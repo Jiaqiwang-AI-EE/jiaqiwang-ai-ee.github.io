@@ -4,7 +4,7 @@ layout: homepage
 
 ## About Me
 
-### Hi! I'm Jiaqi (JYAH-chee).
+### Hi! I'm Jiaqi (pronounced JYAH-chee), and I also go by Jackie.
 
 I recently received my MSc in Artificial Intelligence for Engineering and Design from the University of Bath, located in the beautiful UNESCO World Heritage city of Bath, UK. Through my explorations there, I discovered the research field I am truly passionate about: **Human-Computer Interaction (HCI)**.
 
