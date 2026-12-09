@@ -50,11 +50,6 @@ Exploring this question is a long-term endeavor, and it is the driving motivatio
 - **Machine Learning and Signal Processing:** multichannel signal processing, temporal representation learning, cross-user generalization.
 - **Human-Computer Interaction:** gesture recognition, human activity recognition, interactive and assistive devices.
 
-## Research Questions
-
-- How can complementary information from different sensing modalities improve our understanding of human movement and intention?
-- How can we identify suitable combinations of sensing modalities and wearable form factors for different interaction contexts?
-
 ## Research Portfolio
 
 ### Wrist-Worn Magnetic Induction Sensing for Hand Gesture Recognition
