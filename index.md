@@ -25,7 +25,7 @@ I am currently working on wrist-worn sensing systems that integrate surface elec
 
 ### Wrist-Worn Magnetic Induction Sensing for Hand Gesture Recognition
 
-*MSc Research | University of Bath*
+*MSc Research — University of Bath*
 
 This research explores hand gesture recognition through wrist surface deformation using a planar mutual-inductance sensor array. It integrates multichannel sensing, signal processing, machine learning, and real-time gesture recognition.
 
