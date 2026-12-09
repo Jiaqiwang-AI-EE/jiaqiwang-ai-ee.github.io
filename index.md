@@ -10,6 +10,8 @@ I recently received my MSc in Artificial Intelligence for Engineering and Design
 
 I have new ideas almost every day. I enjoy observing my surroundings, paying attention to everyday objects, and listening to conversations between people. Let me share a couple of simple but fun examples.
 
+(If you're more interested in what I've built than what I've imagined, feel free to jump straight to my [Research Portfolio](#research-portfolio).)
+
 ---
 
 ### 🎧 An Idea on My Way to Class
