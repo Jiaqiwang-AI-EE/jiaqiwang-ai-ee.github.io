@@ -4,11 +4,43 @@ layout: homepage
 
 ## About Me
 
-I received my MSc in Artificial Intelligence for Engineering and Design from the University of Bath, UK, and my BEng in Electronic Information Engineering.
+### Hi! I'm Jiaqi (JYAH-chee).
 
-My research interests lie at the intersection of wearable sensing, machine learning, and human-computer interaction (HCI).
+I recently received my MSc in Artificial Intelligence for Engineering and Design from the University of Bath, located in the beautiful UNESCO World Heritage city of Bath, UK. Through my explorations there, I discovered the research field I am truly passionate about: **Human-Computer Interaction (HCI)**.
 
-I am currently working on wrist-worn sensing systems that integrate surface electromyography (sEMG) and inertial measurement unit (IMU) signals.
+I have new ideas almost every day. I enjoy observing my surroundings, paying attention to everyday objects, and listening to conversations between people. Let me share a couple of simple but fun examples.
+
+---
+
+### 🎧 An Idea on My Way to Class
+
+During my undergraduate studies, I was following my usual routine: opening my AirPods case, choosing my favorite music, putting on my earbuds, and heading to class. What might seem like an ordinary routine to most people sparked a question in my mind:
+
+*Why not embed a touch-sensitive sensor into the stem of an AirPod?*
+
+The stem seemed long enough for an index finger to slide along, and the volume slider on my phone inspired me to imagine adjusting the volume directly through a swiping gesture on the stem.
+
+To my delight, Apple introduced this very interaction with the second-generation AirPods Pro in September 2022!
+
+---
+
+### 🍳 An Idea While Cooking Dinner
+
+During the final semester of my MSc, another idea came to me while preparing dinner. As I was chopping vegetables, I was already thinking about the next step: preheating my electric cooker.
+
+*But I only had two hands!*
+
+This got me imagining smart kitchen countertops and wrist-worn interfaces that could allow people to control appliances with minimal disruption to their ongoing activities, helping them prepare for subsequent tasks in advance.
+
+---
+
+### What Drives My Research
+
+Many more ideas will come, but one question will continue to guide my curiosity:
+
+> **How can we integrate machine learning into devices of diverse form factors to eliminate unnecessary actions, make everyday activities more effortless, or enable a single action to serve multiple purposes?**
+
+Exploring this question is a long-term endeavor, and it is the driving motivation behind my pursuit of a PhD in CS, ECE, or CSE.
 
 ## Research Interests
 
