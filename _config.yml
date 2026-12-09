@@ -1,48 +1,43 @@
+
 # Basic Information
-title: Your Name
-position: Ph.D. Student
-affiliation: Your Affiliation
-affiliation_link: https://www.example.edu/
-email: yourname (at) example.edu
+title: Jiaqi Wang
+position: Wearable Sensing & HCI
+affiliation: MSc, University of Bath
+affiliation_link: https://www.bath.ac.uk/
+email: jiaqiwang538 (at) gmail.com
 
 # Search Engine Optimization (SEO)
-# The following information is used to improve the website traffic from search engines, e.g., Google.
-keywords: minimal light
-description: The Minimal Light is a simple and elegant Jekyll theme for an academic personal homepage.
-canonical: https://minimal-light-theme.yliu.me/
+keywords: Jiaqi Wang, wearable sensing, multimodal sensing, sensor fusion, machine learning, human-computer interaction, HCI
+description: Personal academic website of Jiaqi Wang, with research interests in wearable sensing, multimodal sensor fusion, machine learning, and human-computer interaction.
+canonical: https://jiaqiwang-ai-ee.github.io/
 
 # Links
-# If you don't need one of them, you may delete the corresponding line.
-google_scholar: https://scholar.google.com/
-cv_link: assets/files/curriculum_vitae.pdf
-github_link: https://github.com/
-linkedin: https://www.linkedin.com/
-twitter: https://twitter.com/
+github_link: https://github.com/Jiaqiwang-AI-EE
+linkedin: https://www.linkedin.com/in/jiaqi-wang-ai/
 
-# Images (e.g., your profile picture and your website's favicon)
-# "favicon" and "favicon_dark" are used for the light and dark modes, respectively.
+# Optional Links
+# google_scholar:
+# cv_link:
+# twitter:
+
+# Images
 avatar: ./assets/img/avatar.png
 favicon: ./assets/img/favicon.png
 favicon_dark: ./assets/img/favicon-dark.png
 
 # Footnote
-# You may use this option to disable the footnote, "Powered by Jekyll and Minimal Light theme."
 enable_footnote: true
 
 # Auto Dark Mode
-# You may use this option to disable the automatic dark theme.
 auto_dark_mode: true
 
 # Font
-# You may use this option to choose between Serif and Sans Serif fonts.
 font: "Serif" # or "Sans Serif"
 
 # Google Analytics ID
-# Uncomment the line below and fill in your Google Analytics 4 measurement ID (G-XXXXXXXXXX) to enable it.
 # google_analytics: G-XXXXXXXXXX
 
 # Use this project as a remote theme for GitHub Pages
-# See the guide here: https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll/adding-a-theme-to-your-github-pages-site-using-jekyll
 remote_theme: yaoyao-liu/minimal-light
 
 # The following files will be removed from the generated website.
