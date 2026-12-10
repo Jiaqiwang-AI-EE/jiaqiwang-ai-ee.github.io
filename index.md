@@ -42,7 +42,11 @@ Many more ideas will come, but one question will continue to guide my curiosity:
 
 > **How can we integrate machine learning into devices of diverse form factors to eliminate unnecessary actions, make everyday activities more effortless, or enable a single action to serve multiple purposes?**
 
-Exploring this question is a long-term endeavor, and it is the driving motivation behind my pursuit of a PhD in CS, ECE, or CSE.
+Exploring this question is a long-term endeavor, and it is the driving motivation behind my pursuit of doctoral research.
+
+---
+
+*I am currently seeking PhD opportunities for Fall 2027.*
 
 ## Research Interests
 
