@@ -20,7 +20,7 @@ During my undergraduate studies, I was following my usual routine: opening my Ai
 
 *Why not embed a touch-sensitive sensor into the stem of an AirPod?*
 
-The stem seemed long enough for an index finger to slide along, and the volume slider on my phone inspired me to imagine adjusting the volume directly through a swiping gesture on the stem.
+The stem itself seemed long enough for an index finger to make light contact with it, and the volume slider on my phone then inspired me to imagine adjusting the volume through touch and swiping gestures along the stem.
 
 To my delight, Apple introduced this very interaction with the second-generation AirPods Pro in September 2022!
 
@@ -28,7 +28,7 @@ To my delight, Apple introduced this very interaction with the second-generation
 
 ### 🍳 An Idea While Cooking Dinner
 
-During the final semester of my MSc, another idea came to me while preparing dinner. As I was chopping vegetables, I was already thinking about the next step: preheating my electric cooker.
+During the final semester of my MSc, another idea came to me while preparing dinner. As I was chopping vegetables, I was already thinking about the next step: preheating my frying pan.
 
 *But I only had two hands!*
 
