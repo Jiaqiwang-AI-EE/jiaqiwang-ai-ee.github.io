@@ -6,7 +6,9 @@ layout: homepage
 
 ### Hi! I'm Jiaqi (pronounced JYAH-chee), and I also go by Jackie.
 
-I recently received my MSc in Artificial Intelligence for Engineering and Design from the University of Bath, located in the beautiful UNESCO World Heritage city of Bath, UK. Through my explorations there, I discovered the research field I am truly passionate about: **Human-Computer Interaction (HCI)**.
+I recently received my MSc in Artificial Intelligence for Engineering and Design from the University of Bath, located in the beautiful World Heritage city of Bath, UK. Before that, I earned my BEng in Electronic Information Engineering. Through my explorations at Bath, I discovered the research field I am truly passionate about: **Human-Computer Interaction (HCI)**.
+
+*I am currently seeking PhD opportunities for Fall 2027.*
 
 I have new ideas almost every day. I enjoy observing my surroundings, paying attention to everyday objects, and listening to conversations between people. Let me share a couple of simple but fun examples.
 
