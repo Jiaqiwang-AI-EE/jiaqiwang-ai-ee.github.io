@@ -4,10 +4,12 @@ main:
     authors: "<strong>Jiaqi Wang</strong>, Manuchehr Soleimani"
     conference: "Submitted to <strong>Instrumentation</strong>, 2026."
     image: ./assets/img/mit_prototype.jpg
+    image_position: "50% 50%"
     video: ./assets/videos/mit_gesture_demo.mp4
 
   - title: "Nonlinear Structural Simulation and Finite Element Analysis"
     authors: "<strong>Jiaqi Wang</strong>"
     conference: "Engineering Project, University of Bath."
-    image: ./assets/img/ansys_simulation.jpg
+    image: ./assets/img/ansys_simulation.png
+    image_position: "50% 50%"
     video: ./assets/videos/ansys_simulation_demo.mp4
