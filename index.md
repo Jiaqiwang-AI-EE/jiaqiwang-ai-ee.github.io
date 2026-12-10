@@ -55,3 +55,5 @@ Exploring this question is a long-term endeavor, and it is the driving motivatio
 - **Human-Computer Interaction:** gesture recognition, human activity recognition, interactive and assistive devices.
 
 {% include_relative _includes/portfolio.md %}
+
+{% include_relative _includes/more.md %}
