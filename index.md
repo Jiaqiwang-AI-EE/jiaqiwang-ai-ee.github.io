@@ -48,8 +48,6 @@ Exploring this question is a long-term endeavor, and it is the driving motivatio
 
 ---
 
-*I am currently seeking PhD opportunities for Fall 2027.*
-
 ## Research Interests
 
 - **Wearable and Multimodal Sensing:** sensing mechanisms, sensor fusion, wearable form-factor design.
