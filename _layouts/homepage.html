@@ -41,9 +41,25 @@
     <div class="wrapper">
       <header>
         
-        {% if site.avatar %}
-        <a class="image avatar"><img src="{{ site.avatar }}" alt="avatar" /></a>
-        {% endif %}
+{% if site.avatar %}
+<div style="width: 220px;
+            max-width: 100%;
+            aspect-ratio: 1 / 1;
+            overflow: hidden;
+            border-radius: 0;
+            margin: 0 auto 20px auto;">
+
+  <img src="{{ site.avatar }}"
+       alt="Jiaqi Wang"
+       style="width: 100%;
+              height: 100%;
+              object-fit: cover;
+              object-position: 50% 50%;
+              border-radius: 0;
+              display: block;">
+
+</div>
+{% endif %}
 
         <h1>{{ site.title }}</h1>
 
