@@ -93,6 +93,11 @@
       <div class="periodical">
         <em>{{ link.conference }}</em>
       </div>
+      {% if link.description %}
+      <p style="font-size: 0.9em; line-height: 1.6; margin-top: 10px; margin-bottom: 8px; font-weight: normal;">
+        {{ link.description }}
+      </p>
+      {% endif %}
       {% if link.video %}
       <button type="button"
               class="portfolio-video-button"
