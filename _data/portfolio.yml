@@ -3,13 +3,17 @@ main:
   - title: "Hand Gesture Recognition Using a Planar Wrist-Worn Magnetic Induction Tomography Sensor Array"
     authors: "<strong>Jiaqi Wang</strong>, Manuchehr Soleimani"
     conference: "Submitted to <strong>Instrumentation</strong>, 2026."
+    description: >-
+      This research explores wrist surface deformation as an alternative sensing mechanism for hand gesture recognition. I developed a wrist-worn magnetic induction tomography (MIT) prototype and investigated how multichannel mutual-inductance signals can be used to distinguish hand gestures through signal processing and machine learning. The study also examines cross-session robustness and cross-user generalization, with a real-time gesture recognition system demonstrating its practical feasibility.
     image: ./assets/img/mit_prototype.jpg
     image_position: "50% 50%"
     video: ./assets/videos/mit_gesture_demo.mp4
 
-  - title: "Nonlinear Structural Simulation and Finite Element Analysis"
+  - title: "Finite Element Analysis of Plate Buckling and Post-Buckling Behaviour"
     authors: "<strong>Jiaqi Wang</strong>"
-    conference: "Engineering Project, University of Bath."
+    conference: "Advanced Numerical Methods, University of Bath, 2026."
+    description: >-
+      This project investigates the structural stability of unstiffened and stiffened steel plates under compressive loading using ANSYS. I conducted linear eigenvalue buckling analysis, mesh convergence studies, and comparisons of boundary conditions and buckling modes. The finite element prediction differed from the analytical solution by only 0.044%, while adding three longitudinal stiffening ribs increased the first critical buckling load by 40.6%. I further performed geometrically and materially nonlinear post-buckling analysis, demonstrating the effectiveness of displacement control in capturing the post-peak softening response.
     image: ./assets/img/ansys_simulation.png
     image_position: "50% 50%"
     video: ./assets/videos/ansys_simulation_demo.mp4
