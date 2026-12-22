@@ -1,7 +1,7 @@
 <style>
 .more-grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 3fr);
   gap: 28px;
   margin-bottom: 25px;
 }
@@ -48,10 +48,15 @@
   <div>
     <h3>Fun Projects</h3>
 
-    <strong>MBTI App Design</strong>
+    <strong>MBTI-Inspired Social App Prototype</strong>
 
-    <p>A personal project exploring mobile app
-    design and interactive user experiences.</p>
+    <p>
+      I’m not sure how popular MBTI (Myers-Briggs Type Indicator) is as a conversation starter elsewhere, but in China, asking someone about their MBTI type has become almost as natural as asking about their zodiac sign. While I believe human personalities are far too diverse and complex to fit into just 16 categories, I find it interesting how a simple four-letter label can spark conversations between strangers. I’ve heard MBTI come up in all sorts of settings, from events organised by diverse student communities on campus to job interviews, new employee onboarding, and even casual dinners with friends.
+    </p>
+
+    <p>
+      Out of curiosity, I spent two days using Figma and its built-in AI tools to design an interactive social app prototype inspired by this cultural phenomenon. This was a fun side project exploring UI/UX design and interactive prototyping.
+    </p>
 
     <details class="more-demo">
       <summary>Video Demo</summary>
